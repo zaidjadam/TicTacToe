@@ -1,0 +1,3 @@
+﻿  TicTacToe.cpp
+c:\users\zaid adam\source\repos\tictactoe\tictactoe\tictactoe.cpp(145): warning C4715: 'checkValidMove': not all control paths return a value
+  TicTacToe.vcxproj -> C:\Users\Zaid Adam\source\repos\TicTacToe\Debug\TicTacToe.exe
